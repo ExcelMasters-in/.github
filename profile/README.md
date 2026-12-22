@@ -107,11 +107,11 @@ We engineer high-performance web applications and backend automation bots design
 
 ---
 
-### ⚡ Built-in Community Automation & AI Bot
+### ⚡ Community Automation
 
 Our organization repositories run automated GitHub workflows that handle developer triage, issue categorization, and community support:
 
-* 🤖 **Smart Auto-Reply**: Greets new contributors and directs them to instant formula resources and documentation.
+* 💬 **Welcome Message**: Greets new contributors and directs them to instant formula resources and documentation.
 * 🎯 **Automatic Triage & Assignment**: Auto-assigns new issues to lead maintainers and applies workflow labels (`triage`, `community`).
 * 🛡️ **CI & Integrity Gates**: Continuous integration validating markdown docs, links, and community templates on every branch.
 

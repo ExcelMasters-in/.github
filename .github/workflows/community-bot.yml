@@ -1,4 +1,4 @@
-name: Excel Masters Community AI Bot
+name: Excel Masters Community Automation
 
 on:
   issues:
@@ -49,7 +49,7 @@ jobs:
               console.log('Labels error:', err.message);
             }
 
-            // Post welcoming AI assistant response
+            // Post the standard issue welcome message
             const commentBody = `👋 **Hi @${author}! Welcome to [Excel Masters](https://www.excelmasters.in/)!**\n\n` +
               `Thank you for reaching out. Your issue has been logged, tagged for \`triage\`, and auto-assigned to core maintainer @Kukzze for review.\n\n` +
               `### ⚡ Quick Community Links:\n` +
